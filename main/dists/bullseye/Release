@@ -1,0 +1,19 @@
+Architectures: armhf
+Codename: bullseye
+Components: main
+Date: Wed, 30 Dec 2026 05:27:36 +0000
+Label: hvac-cibe-main
+Origin: hvac-cibe
+Suite: hvac-cibe-main
+MD5Sum:
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-armhf/Packages
+ a814cf79e2f9a28d54e8a7be19c1e04e               29 main/binary-armhf/Packages.gz
+SHA1:
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-armhf/Packages
+ f36166b1cc4976f0503b8dcde5f877acf5ab2948               29 main/binary-armhf/Packages.gz
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-armhf/Packages
+ 4cf2cc51d3715550c173722f28a7109c441ffed74d1cf7aa28d268cb66b2541a               29 main/binary-armhf/Packages.gz
+SHA512:
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-armhf/Packages
+ 4b80118550bb62ab4c093934ab1d3ed341104f69f8622bf5ede3b8bc1adda1fff07fb63f3b98a3b0bcbdbcfa3ef224166aebff87a709b770933e202aa1f45616               29 main/binary-armhf/Packages.gz

@@ -1,0 +1,21 @@
+Architectures: armhf
+ButAutomaticUpgrades: yes
+Codename: trixie
+Components: main
+Date: Fri, 01 Jan 2027 04:06:11 +0000
+Label: hvac-cibe-experimental
+NotAutomatic: yes
+Origin: hvac-cibe
+Suite: hvac-cibe-experimental
+MD5Sum:
+ 4cc68657393fb2740739d87daa53a2c8            10150 main/binary-armhf/Packages
+ b410394a05b7d865b29368d5d252c284             3122 main/binary-armhf/Packages.gz
+SHA1:
+ b81abbeb705821f4542e8d54bf2640c4b91e30af            10150 main/binary-armhf/Packages
+ 7fb9ec06629a9b4538d062ec8721cfc564119bbc             3122 main/binary-armhf/Packages.gz
+SHA256:
+ 5b1b9f853bf3b7630f3921ec4e90a48b7c05e1bd9be6d9b2a7832d58be82dafb            10150 main/binary-armhf/Packages
+ b8337abbef2892def63de7a38ce26c39d8b358f49f1b5e18314481ab2a6e83ea             3122 main/binary-armhf/Packages.gz
+SHA512:
+ 16b1859bc38b7f79dd972a0483ade4ba14d684bcf31e4450e4e0a970ab8c73c551f394a7a9f4467e2f85cda08687cbba9dac43acb0c3d78210191cebbad7cd17            10150 main/binary-armhf/Packages
+ 502bea7c7f360dcded7899927b162cafe14ca29ac13e5943bcb00375c1bcf983a8070aaa1bb3b2e979f9e6b44b9d24c488152d254acaf1646ac927d45e0511a1             3122 main/binary-armhf/Packages.gz

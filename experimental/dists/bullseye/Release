@@ -1,0 +1,21 @@
+Architectures: armhf
+ButAutomaticUpgrades: yes
+Codename: bullseye
+Components: main
+Date: Fri, 01 Jan 2027 04:06:11 +0000
+Label: hvac-cibe-experimental
+NotAutomatic: yes
+Origin: hvac-cibe
+Suite: hvac-cibe-experimental
+MD5Sum:
+ 0d445814dc6266b085907784815184a8            10170 main/binary-armhf/Packages
+ 85aaa3ad78d434b4d365211b7e719397             3113 main/binary-armhf/Packages.gz
+SHA1:
+ 5361511eeec908f8387cfd3345840adb42de3a47            10170 main/binary-armhf/Packages
+ eb966e2f145594d250ccea5c9094baab6e479806             3113 main/binary-armhf/Packages.gz
+SHA256:
+ 2398b8889b297daf9b39daf14c272c5c3061aa7ea3ba560d7b430e88651f2cc9            10170 main/binary-armhf/Packages
+ f545fd5b738d4725060d9c4a4f416a1ec9d32e751aca1f16c7f4a1d0e28ec425             3113 main/binary-armhf/Packages.gz
+SHA512:
+ abe1f9d69347539a842396339acad342695dd801a51dff602a80aa25bb4ca9df3294813b509879bb7590cdae6cc14cd49937ecccc8fd034cd401af47b8b2ca5a            10170 main/binary-armhf/Packages
+ 9f9b820ccc9102152fe2c2e84d170e231acf2ff00d1f6fff98393e2c5c111d9ae3566fe09532ffd139bdfb233f9aae4c471b74e0cd5321cbbea65f026955d930             3113 main/binary-armhf/Packages.gz

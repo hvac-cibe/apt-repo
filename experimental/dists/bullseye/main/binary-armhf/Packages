@@ -1,0 +1,209 @@
+Package: hvac-cibe
+Version: 0.1.0+deb11.37.ge43cfeec.pr3
+Architecture: all
+Maintainer: Arve Hjønnevåg <src@arve.hjonnevag.com>
+Installed-Size: 60
+Depends: hvac-cibe-busd (>= 0.1.0+deb11.37.ge43cfeec.pr3), hvac-cibe-sensord (>= 0.1.0+deb11.37.ge43cfeec.pr3), hvac-cibe-stated (>= 0.1.0+deb11.37.ge43cfeec.pr3)
+Recommends: hvac-cibe-matterd (>= 0.1.0+deb11.37.ge43cfeec.pr3), hvac-cibe-logd (>= 0.1.0+deb11.37.ge43cfeec.pr3)
+Filename: pool/main/bullseye/hvac-cibe_0.1.0+deb11.37.ge43cfeec.pr3_all.deb
+Size: 18728
+MD5sum: b215693a723451b814019fabc7a883ba
+SHA1: 2f701861aa730dcda5b274788634f8f8817da6ce
+SHA256: 53a9ae365347c6ece97961e1ceb6c069f84da7d323931bbd8fa6c29ee993f956
+Section: misc
+Priority: optional
+Homepage: https://github.com/hvac-cibe/hvac-cibe
+Description: Modular Carrier Infinity / Bryant Evolution (ABCD) HVAC service suite
+ Meta-package installing the core hvac-cibe daemons (busd, sensord, stated) and
+ recommending the optional Matter bridge (matterd) and binary bus logger (logd).
+
+Package: hvac-cibe-all
+Version: 0.1.0+deb11.37.gb7c8769c.pr3
+Architecture: all
+Maintainer: Arve Hjønnevåg <src@arve.hjonnevag.com>
+Installed-Size: 9
+Depends: hvac-cibe (>= 0.1.0+deb11.37.ge43cfeec.pr3), hvac-cibe-busd (>= 0.1.0+deb11.37.ge43cfeec.pr3), hvac-cibe-sensord (>= 0.1.0+deb11.37.ge43cfeec.pr3), hvac-cibe-stated (>= 0.1.0+deb11.37.ge43cfeec.pr3), hvac-cibe-matterd (>= 0.1.0+deb11.37.ge43cfeec.pr3), hvac-cibe-logd (>= 0.1.0+deb11.37.ge43cfeec.pr3), matter-controllerd (>= 0.1.0+deb11.37.g3c57e1d2.pr3), matter-historyd (>= 0.1.0+deb11.37.g3c57e1d2.pr3), onewire-matter-bridge (>= 0.1.0+deb11.37.g79e94152.pr3)
+Filename: pool/main/bullseye/hvac-cibe-all_0.1.0+deb11.37.gb7c8769c.pr3_all.deb
+Size: 2564
+MD5sum: 173e418d44bd44c40ffde1a071c0cfc9
+SHA1: 30cebf3b932802dac797b9273840c3cd0be91521
+SHA256: 3176f6495b0ef65415548235b8afc41aead087ecafa76247d2e405769ab09afb
+Section: metapackages
+Priority: optional
+Homepage: https://github.com/hvac-cibe/debian-packages
+Description: Complete hvac-cibe suite, Matter controller, history, and 1-Wire bridge
+ Meta-package installing every hvac-cibe APT repository package together:
+ the core hvac-cibe daemons (busd, sensord, stated), optional Matter bridge
+ and binary bus logger (matterd, logd), standalone Matter controller and
+ telemetry history daemon (matter-controllerd, matter-historyd), and
+ 1-Wire to Matter sensor bridge (onewire-matter-bridge).
+
+Package: hvac-cibe-busd
+Source: hvac-cibe
+Version: 0.1.0+deb11.37.ge43cfeec.pr3
+Architecture: armhf
+Maintainer: Arve Hjønnevåg <src@arve.hjonnevag.com>
+Installed-Size: 2666
+Depends: libc6 (>= 2.30), libgcc-s1 (>= 4.3), debconf (>= 0.5) | debconf-2.0, adduser, ucf
+Filename: pool/main/bullseye/hvac-cibe-busd_0.1.0+deb11.37.ge43cfeec.pr3_armhf.deb
+Size: 583504
+MD5sum: d59f2bd9a63737e964e151bad3ca4b0d
+SHA1: 01719803ef736d179dc2c8464725a12f51c7dd8b
+SHA256: 66d6d28cdfc8f13cb5e8c0bda6bd508a639f9e5b4449f5fbce72af2bfd08af3a
+Section: misc
+Priority: optional
+Homepage: https://github.com/hvac-cibe/hvac-cibe
+Description: RS-485 bus multiplexer daemon for Carrier Infinity / Bryant Evolution HVAC
+ Owns the RS-485 serial interface (38400 8N1) for Carrier Infinity / Bryant
+ Evolution ("ABCD") HVAC systems and exposes read-only bus-monitor.sock and
+ read-write bus-device.sock AF_UNIX SOCK_SEQPACKET sockets with exclusive
+ zone address claims and strict turnaround deadline enforcement.
+ Includes hvac-cibe-busctl and hvac-cibe-ipc-bench.
+
+Package: hvac-cibe-logd
+Source: hvac-cibe
+Version: 0.1.0+deb11.37.ge43cfeec.pr3
+Architecture: armhf
+Maintainer: Arve Hjønnevåg <src@arve.hjonnevag.com>
+Installed-Size: 1722
+Depends: libc6 (>= 2.30), libgcc-s1 (>= 4.3), adduser, hvac-cibe-busd (= 0.1.0+deb11.37.ge43cfeec.pr3)
+Filename: pool/main/bullseye/hvac-cibe-logd_0.1.0+deb11.37.ge43cfeec.pr3_armhf.deb
+Size: 464840
+MD5sum: c7da0eed9927ca06701056c3001f026e
+SHA1: 34bca4628783d56d65b77bdff27126e88a51860c
+SHA256: 7ada8079fbeab00c1c89af8af3fa2b7287d463fb342c383dd58cdd53e76287ec
+Section: misc
+Priority: optional
+Homepage: https://github.com/hvac-cibe/hvac-cibe
+Description: Deduplicating binary ABCD bus logger daemon and CLI
+ Passively subscribes to hvac-cibe-busd and writes compact, CRC-32C-checked,
+ deduplicated .cibelog segment files with restart checkpoint continuity and
+ bounded disk retention. Includes hvac-cibe-logctl.
+
+Package: hvac-cibe-matterd
+Source: hvac-cibe
+Version: 0.1.0+deb11.37.ge43cfeec.pr3
+Architecture: armhf
+Maintainer: Arve Hjønnevåg <src@arve.hjonnevag.com>
+Installed-Size: 4393
+Depends: libc6 (>= 2.30), libgcc-s1 (>= 4.3), adduser, hvac-cibe-stated (= 0.1.0+deb11.37.ge43cfeec.pr3)
+Recommends: avahi-daemon, hvac-cibe-sensord
+Filename: pool/main/bullseye/hvac-cibe-matterd_0.1.0+deb11.37.ge43cfeec.pr3_armhf.deb
+Size: 1190728
+MD5sum: 25485ae4422896bc46976604aeb00442
+SHA1: dc2be78df6e484258ed6e510ed5741b549276778
+SHA256: d704bfa1b9a7c6e3a300e7169ef6f8372d3e94a3b6bec5de33a968afeada9e40
+Section: misc
+Priority: optional
+Homepage: https://github.com/hvac-cibe/hvac-cibe
+Description: Standalone Matter status and zone control bridge for hvac-cibe
+ Exposes live Carrier Infinity / Bryant Evolution HVAC telemetry and permitted
+ zone controls to Matter controllers (such as Google Home) over UDP 5541 with
+ Avahi D-Bus and SO_REUSEPORT coexistence alongside onewire-matter-bridge.
+ Includes the hvac-cibe-matterctl administration CLI.
+
+Package: hvac-cibe-sensord
+Source: hvac-cibe
+Version: 0.1.0+deb11.37.ge43cfeec.pr3
+Architecture: armhf
+Maintainer: Arve Hjønnevåg <src@arve.hjonnevag.com>
+Installed-Size: 2579
+Depends: libc6 (>= 2.30), libgcc-s1 (>= 4.3), adduser, hvac-cibe-busd (= 0.1.0+deb11.37.ge43cfeec.pr3)
+Recommends: matter-controllerd
+Filename: pool/main/bullseye/hvac-cibe-sensord_0.1.0+deb11.37.ge43cfeec.pr3_armhf.deb
+Size: 619208
+MD5sum: f6c8512a6a4fa8f912cedbdc3cb169fe
+SHA1: e8cf08146017bcaae42b776d27e12d67878395e9
+SHA256: 411d480a5a2991ce09791aeac144b118e0a4ad62eee3e1d2d2218dada257c836
+Section: misc
+Priority: optional
+Homepage: https://github.com/hvac-cibe/hvac-cibe
+Description: Zone Smart Sensor controller daemon backed by matter-controllerd
+ Emulates Carrier Infinity / Bryant Evolution Zone Smart Sensors (0x0121..0x0128)
+ over hvac-cibe-busd using temperatures and setpoints from matter-controllerd,
+ exposing status.sock and write-protected control.sock plus hvac-cibe-sensorctl.
+
+Package: hvac-cibe-stated
+Source: hvac-cibe
+Version: 0.1.0+deb11.37.ge43cfeec.pr3
+Architecture: armhf
+Maintainer: Arve Hjønnevåg <src@arve.hjonnevag.com>
+Installed-Size: 2029
+Depends: libc6 (>= 2.30), libgcc-s1 (>= 4.3), adduser, hvac-cibe-busd (= 0.1.0+deb11.37.ge43cfeec.pr3)
+Filename: pool/main/bullseye/hvac-cibe-stated_0.1.0+deb11.37.ge43cfeec.pr3_armhf.deb
+Size: 516124
+MD5sum: 3fa14e92ee1df93cf7e1823a541107cb
+SHA1: 04993f79ef67dbd36648bda35f2abf97d0984a33
+SHA256: 71754e45c952f4b22f0b1ae1f53a5c9f387441783d93bb99a9874214de14df5c
+Section: misc
+Priority: optional
+Homepage: https://github.com/hvac-cibe/hvac-cibe
+Description: Passive ABCD bus snooper and unified HVAC state daemon
+ Passively decodes Main Thermostat, Indoor Unit, Outdoor Unit, Damper, and Zone
+ registers from hvac-cibe-busd (plus optional overlays from hvac-cibe-sensord)
+ and serves unified live HVAC telemetry on /run/hvac-cibe-stated/status.sock
+ alongside the hvac-cibe-statectl CLI.
+
+Package: matter-controllerd
+Version: 0.1.0+deb11.37.g3c57e1d2.pr3
+Architecture: armhf
+Maintainer: Arve Hjønnevåg <src@arve.hjonnevag.com>
+Installed-Size: 4572
+Depends: libc6 (>= 2.30), libgcc-s1 (>= 4.3), debconf (>= 0.5) | debconf-2.0, adduser, ucf
+Recommends: ca-certificates, git | python3
+Suggests: matter-historyd
+Filename: pool/main/bullseye/matter-controllerd_0.1.0+deb11.37.g3c57e1d2.pr3_armhf.deb
+Size: 1226816
+MD5sum: 544316ecf2a6f6b1f86dbf9060b6e3b5
+SHA1: 623c4489fa6d79ae2ce155cc43e4a1b751a267db
+SHA256: 0ac625e088a9a64ca07551566d2de216ab0364f20ea7b3bc6efa264b08724774
+Section: misc
+Priority: optional
+Homepage: https://github.com/hvac-cibe/matter-controllerd
+Description: Standalone Rust Matter controller daemon and CLI
+ Runs a persistent Matter operational fabric controller daemon
+ (matter-controllerd) exposing dual AF_UNIX SOCK_SEQPACKET IPC sockets
+ (client.sock and admin.sock) with POSIX group access control, plus the
+ matter-controllerctl administration and monitoring CLI.
+
+Package: matter-historyd
+Source: matter-controllerd
+Version: 0.1.0+deb11.37.g3c57e1d2.pr3
+Architecture: armhf
+Maintainer: Arve Hjønnevåg <src@arve.hjonnevag.com>
+Installed-Size: 2261
+Depends: libc6 (>= 2.30), libgcc-s1 (>= 4.3), adduser, matter-controllerd
+Filename: pool/main/bullseye/matter-historyd_0.1.0+deb11.37.g3c57e1d2.pr3_armhf.deb
+Size: 571240
+MD5sum: 422ce7ebe85e6c51688f966e420f86ac
+SHA1: 07e96193d6cfb0c640b32ee1a990cc1ed06bf400
+SHA256: 9ba322ed1cde42d034dd5856321c2f69dd789552b0ed37adfd0f7574f65ec03c
+Section: misc
+Priority: optional
+Homepage: https://github.com/hvac-cibe/matter-controllerd
+Description: Multi-tier Matter telemetry history daemon and CLI
+ Subscribes to matter-controllerd over client.sock and maintains
+ multi-tier min/max telemetry rollups (RAM-only 10m and 1h tiers plus
+ disk-persisted local-calendar 1d and 1mo tiers flushed only on rollover)
+ for temperature, humidity, and battery metrics, plus the
+ matter-historyctl query CLI.
+
+Package: onewire-matter-bridge
+Version: 0.1.0+deb11.37.g79e94152.pr3
+Architecture: armhf
+Maintainer: Arve Hjønnevåg <src@arve.hjonnevag.com>
+Installed-Size: 4366
+Depends: libc6 (>= 2.30), libgcc-s1 (>= 4.3), debconf (>= 0.5) | debconf-2.0, acl, adduser, ucf
+Filename: pool/main/bullseye/onewire-matter-bridge_0.1.0+deb11.37.g79e94152.pr3_armhf.deb
+Size: 1198580
+MD5sum: 0a71c51662ee278e3d8affdf7dae6e03
+SHA1: ff7658220daa251aec50c6346d4f6e5607cf3101
+SHA256: 240a3b99870ac8e30c3424d83299ba5795eb287094d25b8bdf010c959ac006e3
+Section: misc
+Priority: optional
+Description: Standalone Rust 1-Wire to Matter Bridge daemon and CLI
+ Runs a standalone Matter Bridge daemon (onewire-matter-bridged) that reads
+ 1-Wire DS18B20 temperature sensors over one or more DS2482-100 I2C bridges
+ and exposes them as native bridged Matter devices, together with the
+ onewire-bridgectl local administration CLI.
+
